@@ -111,6 +111,7 @@ public class GameScreen extends ScreenAdapter {
 
     @Override
     public void render(float delta) {
+        main.batch.setProjectionMatrix(main.camera.combined);
         handleInput();
 
         if (gameSession.state == GameState.PLAYING) {

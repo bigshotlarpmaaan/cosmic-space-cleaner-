@@ -33,6 +33,7 @@ public class MenuScreen extends ScreenAdapter {
 
     @Override
     public void render(float delta) {
+        main.batch.setProjectionMatrix(main.camera.combined);
         main.camera.update();
         main.batch.setProjectionMatrix(main.camera.combined);
         ScreenUtils.clear(Color.WHITE);

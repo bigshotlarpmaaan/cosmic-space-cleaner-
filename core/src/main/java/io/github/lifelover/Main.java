@@ -16,6 +16,8 @@ import com.badlogic.gdx.math.Vector3;
 import com.badlogic.gdx.physics.box2d.Box2D;
 import com.badlogic.gdx.physics.box2d.World;
 import com.badlogic.gdx.utils.ScreenUtils;
+import com.badlogic.gdx.utils.viewport.FitViewport;
+import com.badlogic.gdx.utils.viewport.Viewport;
 
 import io.github.lifelover.screens.GameScreen;
 import io.github.lifelover.screens.SettingsScreen;
@@ -43,6 +45,7 @@ public class Main extends Game {
     public BitmapFont pauseFont;
     public GameSession gameSession;
     public AudioManager audioManager;
+    public Viewport viewport;
 
     float accumulator = 0;
 
@@ -54,6 +57,7 @@ public class Main extends Game {
         audioManager.isSoundOn = MemoryManager.loadIsSoundOn();
         audioManager.isMusicOn = MemoryManager.loadIsMusicOn();
         batch = new SpriteBatch();
+        FitViewport viewport = new FitViewport(GameSettings.SCREEN_WIDTH, GameSettings.SCREEN_HEIGHT, camera);
         camera = new OrthographicCamera();
         camera.setToOrtho(false, GameSettings.SCREEN_WIDTH, GameSettings.SCREEN_HEIGHT);
         camera.position.set(GameSettings.SCREEN_WIDTH / 2f, GameSettings.SCREEN_HEIGHT / 2f, 0);
