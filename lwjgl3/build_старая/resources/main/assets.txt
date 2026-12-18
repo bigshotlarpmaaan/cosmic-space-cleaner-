@@ -1,0 +1,16 @@
+Sounds/background_music.mp3
+Sounds/destroy.mp3
+Sounds/shoot.mp3
+fonts/ofont.ru_Montserrat.ttf
+textures/background.png
+textures/blackout_full.png
+textures/blackout_middle.png
+textures/blackout_top.png
+textures/bullet.png
+textures/button_background_long.png
+textures/button_background_short.png
+textures/ice.png
+textures/life.png
+textures/pause_icon.png
+textures/ship.png
+textures/trash.png
